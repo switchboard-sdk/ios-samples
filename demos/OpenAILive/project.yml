@@ -5,7 +5,7 @@ options:
 packages:
   switchboard-sdk-ios:
     url: https://github.com/switchboard-sdk/switchboard-sdk-ios
-    exactVersion: 3.3.0
+    exactVersion: 3.4.0
 targets:
   OpenAILive:
     type: application
