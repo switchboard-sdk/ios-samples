@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/switchboard-sdk/switchboard-sdk-ios",
       "state" : {
-        "revision" : "7356d08f5b60ed480cc49cc6789dd3c0b97c8345",
-        "version" : "3.3.0"
+        "revision" : "9fb9d240e8eea2050c02efe94cd6d7026dc033f8",
+        "version" : "3.4.0"
       }
     }
   ],
